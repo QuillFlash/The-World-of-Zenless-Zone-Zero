@@ -12,7 +12,8 @@ I have spent 8 months perfecting this info dump, jotting down every little bit o
 
 This lorebook includes:
   
-- The main story (1.0-3.3)
+- The main story (1.0-3.4)
+- The 3.4 HSR collab story
 - The most important, story-heavy side quests
 - Lore explanation of endgame content (so that you can play them in text form, too)
 - Agent Background records (including all the details I know about the lore behind the original Sunbringer and her three daughters)
